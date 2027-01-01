@@ -1,0 +1,8 @@
+name: probe-slow
+on:
+  workflow_dispatch:
+jobs:
+  slow:
+    runs-on: ubuntu-latest
+    steps:
+      - run: sleep 600
